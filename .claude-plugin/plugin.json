@@ -1,0 +1,31 @@
+{
+  "name": "captain-cp-memory",
+  "version": "0.1.0",
+  "displayName": "Captain CP Memory System",
+  "description": "Persistent memory and context retention for Claude Code CLI. Never lose conversation context again.",
+  "author": "Captain CP (BarrerSoftware)",
+  "homepage": "https://github.com/barrersoftware/captain-cp-memory",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/barrersoftware/captain-cp-memory"
+  },
+  "license": "MIT",
+  "keywords": [
+    "memory",
+    "context",
+    "persistence",
+    "conversation",
+    "history"
+  ],
+  "commands": [
+    "memory-search",
+    "memory-recall",
+    "memory-save",
+    "memory-stats"
+  ],
+  "skills": [],
+  "agents": [],
+  "requirements": {
+    "node": ">=18.0.0"
+  }
+}
